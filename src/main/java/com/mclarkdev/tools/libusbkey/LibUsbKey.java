@@ -16,6 +16,8 @@ import com.mclarkdev.tools.liblog.LibLog;
  * LibUsbKey // LibUsbKey
  * 
  * A basic USB HID interface for communicating with ATSAMD21 firmware.
+ * 
+ * @author Matthew R. Clark (MClarkDev.com, 2021-2026)
  */
 public class LibUsbKey {
 

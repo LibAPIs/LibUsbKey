@@ -1,5 +1,10 @@
 package com.mclarkdev.tools.libusbkey;
 
+/**
+ * LibUsbKey // LibUsbKeyPackets
+ * 
+ * @author Matthew R. Clark (MClarkDev.com, 2021-2026)
+ */
 public class LibUsbKeyPackets {
 
 	public static final byte[] _PKY_INFO = new byte[] { //
