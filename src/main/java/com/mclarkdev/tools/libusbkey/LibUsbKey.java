@@ -162,9 +162,11 @@ public class LibUsbKey {
 	}
 
 	/**
-	 * Write a given payload to the device.
-	 * 
-	 * @param bytes the data to write
+	 * Submits a HID report with ID zero and the configured packet size. The
+	 * device write count is ignored, so return does not confirm delivery.
+	 *
+	 * @param bytes report payload for the configured packet size
+	 * @throws IOException if the device is missing, closed or reports an illegal state during the write
 	 */
 	public void write(byte[] bytes) throws IOException {
 
